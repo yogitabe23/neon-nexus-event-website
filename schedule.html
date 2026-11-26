@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Day-by-day schedule for Neon Nexus 2027.">
+    <title>Schedule | Neon Nexus 2027</title>
+    <link rel="icon" href="assets/robot.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <nav class="container nav-inner" aria-label="Main navigation">
+        <a href="index.html" class="brand"><img src="assets/robot.svg" alt=""> Neon Nexus</a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="schedule.html" class="active" aria-current="page">Schedule</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="register.html" class="btn btn-primary">Register</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-header">
+        <div class="container">
+            <span class="eyebrow">12 – 14 March 2027</span>
+            <h1>Event Schedule</h1>
+            <p>Three days of competitions, talks and nights to remember.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="day-tabs" role="tablist">
+                <button class="day-tab active" role="tab" aria-selected="true" data-day="day1">Day 1 · 12 Mar</button>
+                <button class="day-tab" role="tab" aria-selected="false" data-day="day2">Day 2 · 13 Mar</button>
+                <button class="day-tab" role="tab" aria-selected="false" data-day="day3">Day 3 · 14 Mar</button>
+            </div>
+
+            <div class="schedule-day table-wrap" id="day1">
+                <table class="schedule-table">
+                    <thead>
+                        <tr><th>Time</th><th>Event</th><th>Category</th><th>Venue</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>9:00 AM</td><td>Opening Ceremony &amp; Keynote</td><td>Talk</td><td>Main Auditorium</td></tr>
+                        <tr><td>10:30 AM</td><td>Hackathon Kick-off</td><td>Coding</td><td>Lab 4</td></tr>
+                        <tr><td>2:00 PM</td><td>RoboRace Qualifiers</td><td>Robotics</td><td>Ground A</td></tr>
+                        <tr><td>4:00 PM</td><td>AI Workshop: Build Your First Model</td><td>Workshop</td><td>Seminar Hall 2</td></tr>
+                        <tr><td>7:30 PM</td><td>Neon Night: DJ Set</td><td>Night Show</td><td>Open Air Theatre</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="schedule-day table-wrap" id="day2" hidden>
+                <table class="schedule-table">
+                    <thead>
+                        <tr><th>Time</th><th>Event</th><th>Category</th><th>Venue</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>10:00 AM</td><td>Valorant Esports — Group Stage</td><td>Gaming</td><td>Auditorium</td></tr>
+                        <tr><td>10:30 AM</td><td>Hackathon Final Submissions</td><td>Coding</td><td>Lab 4</td></tr>
+                        <tr><td>11:00 AM</td><td>Code Clash — Rounds 1 &amp; 2</td><td>Coding</td><td>Lab 2</td></tr>
+                        <tr><td>2:00 PM</td><td>Drone Challenge</td><td>Robotics</td><td>Ground B</td></tr>
+                        <tr><td>3:30 PM</td><td>Design-A-Thon</td><td>Design</td><td>Design Studio</td></tr>
+                        <tr><td>7:30 PM</td><td>Battle of the Bands</td><td>Night Show</td><td>Open Air Theatre</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="schedule-day table-wrap" id="day3" hidden>
+                <table class="schedule-table">
+                    <thead>
+                        <tr><th>Time</th><th>Event</th><th>Category</th><th>Venue</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>10:00 AM</td><td>AI Quiz Bowl</td><td>AI &amp; Tech</td><td>Seminar Hall 1</td></tr>
+                        <tr><td>11:30 AM</td><td>Code Clash — Final</td><td>Coding</td><td>Lab 2</td></tr>
+                        <tr><td>1:00 PM</td><td>RoboRace Finals</td><td>Robotics</td><td>Ground A</td></tr>
+                        <tr><td>3:00 PM</td><td>Valorant Esports — Grand Final</td><td>Gaming</td><td>Auditorium</td></tr>
+                        <tr><td>5:30 PM</td><td>Prize Distribution &amp; Closing</td><td>Ceremony</td><td>Main Auditorium</td></tr>
+                        <tr><td>8:00 PM</td><td>Neon Nexus Live Concert</td><td>Night Show</td><td>Open Air Theatre</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="credit">Timings may change slightly. Final updates will be shared by email with registered participants.</p>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <a href="index.html" class="brand"><img src="assets/robot.svg" alt=""> Neon Nexus</a>
+                <p>The annual tech &amp; innovation fest for college students. 12 – 14 March 2027.</p>
+            </div>
+            <div>
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="schedule.html">Schedule</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Get Involved</h4>
+                <ul>
+                    <li><a href="register.html">Register</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="contact.html#faq">FAQs</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">© <span id="year">2027</span> Neon Nexus. All rights reserved.</div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

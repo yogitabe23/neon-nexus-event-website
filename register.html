@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Register for events at Neon Nexus 2027.">
+    <title>Register | Neon Nexus 2027</title>
+    <link rel="icon" href="assets/robot.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <nav class="container nav-inner" aria-label="Main navigation">
+        <a href="index.html" class="brand"><img src="assets/robot.svg" alt=""> Neon Nexus</a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="register.html" class="btn btn-primary" aria-current="page">Register</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-header">
+        <div class="container">
+            <span class="eyebrow">Join Neon Nexus 2027</span>
+            <h1>Register for Events</h1>
+            <p>Fill in your details and pick an event. It takes less than two minutes.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container form-layout">
+            <div class="form-card">
+                <form data-validate novalidate>
+                    <h2>Participant Details</h2>
+                    <p style="color:var(--muted); margin-bottom:26px;">Fields marked <span style="color:var(--accent)">*</span> are required.</p>
+
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="name">Full Name <span class="req">*</span></label>
+                            <input type="text" id="name" name="name" placeholder="e.g. Ayesha Khan" autocomplete="name" required>
+                            <span class="error-msg"></span>
+                        </div>
+                        <div class="field">
+                            <label for="email">Email <span class="req">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="you@college.edu" autocomplete="email" required>
+                            <span class="error-msg"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="phone">Phone <span class="req">*</span></label>
+                            <input type="tel" id="phone" name="phone" placeholder="+92 300 1234567" autocomplete="tel" required>
+                            <span class="error-msg"></span>
+                        </div>
+                        <div class="field">
+                            <label for="event">Select Event <span class="req">*</span></label>
+                            <select id="event" name="event" required>
+                                <option value="">Choose an event…</option>
+                                <option>Hackathon</option>
+                                <option>RoboRace</option>
+                                <option>Code Clash</option>
+                                <option>Valorant Esports</option>
+                                <option>Drone Challenge</option>
+                                <option>AI Quiz Bowl</option>
+                                <option>Design-A-Thon</option>
+                            </select>
+                            <span class="error-msg"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="college">College / University <span class="req">*</span></label>
+                            <input type="text" id="college" name="college" placeholder="Your institution" required>
+                            <span class="error-msg"></span>
+                        </div>
+                        <div class="field">
+                            <label for="department">Department</label>
+                            <input type="text" id="department" name="department" placeholder="e.g. Computer Science">
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="team">Team Name <small style="color:var(--muted)">(for team events)</small></label>
+                        <input type="text" id="team" name="team" placeholder="Optional">
+                    </div>
+
+                    <div class="field">
+                        <label class="checkbox">
+                            <input type="checkbox" name="terms" required>
+                            I agree to follow the fest code of conduct and event rules.
+                        </label>
+                        <span class="error-msg"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Complete Registration</button>
+                </form>
+
+                <div class="form-success" role="status">
+                    <div class="icon">✓</div>
+                    <h2>You're in, <span data-name>friend</span>!</h2>
+                    <p>Thanks for registering. A confirmation with event details will be sent to your email.</p>
+                    <a href="schedule.html" class="btn btn-outline" style="margin-top:22px; width:auto;">View Schedule</a>
+                </div>
+            </div>
+
+            <aside>
+                <div class="info-card">
+                    <h3>Why register?</h3>
+                    <ul class="check-list">
+                        <li>Free entry to all talks &amp; night shows</li>
+                        <li>Participation certificate</li>
+                        <li>Prizes worth ₹2 lakh</li>
+                        <li>Meet mentors &amp; recruiters</li>
+                    </ul>
+                </div>
+                <div class="info-card">
+                    <h3>Important dates</h3>
+                    <ul class="info-list">
+                        <li><span class="ico">📝</span><div>Registration closes<small>5 March 2027</small></div></li>
+                        <li><span class="ico">🚀</span><div>Fest begins<small>12 March 2027, 9:00 AM</small></div></li>
+                        <li><span class="ico">🏆</span><div>Prize distribution<small>14 March 2027, 5:30 PM</small></div></li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <a href="index.html" class="brand"><img src="assets/robot.svg" alt=""> Neon Nexus</a>
+                <p>The annual tech &amp; innovation fest for college students. 12 – 14 March 2027.</p>
+            </div>
+            <div>
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="schedule.html">Schedule</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Get Involved</h4>
+                <ul>
+                    <li><a href="register.html">Register</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="contact.html#faq">FAQs</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">© <span id="year">2027</span> Neon Nexus. All rights reserved.</div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

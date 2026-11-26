@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact the Neon Nexus 2027 team and read frequently asked questions.">
+    <title>Contact | Neon Nexus 2027</title>
+    <link rel="icon" href="assets/robot.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <nav class="container nav-inner" aria-label="Main navigation">
+        <a href="index.html" class="brand"><img src="assets/robot.svg" alt=""> Neon Nexus</a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Events</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+            <li><a href="register.html" class="btn btn-primary">Register</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-header">
+        <div class="container">
+            <span class="eyebrow">Get in Touch</span>
+            <h1>Contact Us</h1>
+            <p>Questions about events, sponsorship or volunteering? We'd love to hear from you.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container form-layout">
+            <div class="form-card">
+                <form data-validate novalidate>
+                    <h2>Send a Message</h2>
+                    <p style="color:var(--muted); margin-bottom:26px;">We usually reply within 24 hours.</p>
+
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="c-name">Name <span class="req">*</span></label>
+                            <input type="text" id="c-name" name="name" autocomplete="name" required>
+                            <span class="error-msg"></span>
+                        </div>
+                        <div class="field">
+                            <label for="c-email">Email <span class="req">*</span></label>
+                            <input type="email" id="c-email" name="email" autocomplete="email" required>
+                            <span class="error-msg"></span>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="c-subject">Subject <span class="req">*</span></label>
+                        <select id="c-subject" name="subject" required>
+                            <option value="">Choose a topic…</option>
+                            <option>Event registration</option>
+                            <option>Sponsorship</option>
+                            <option>Volunteering</option>
+                            <option>Other</option>
+                        </select>
+                        <span class="error-msg"></span>
+                    </div>
+
+                    <div class="field">
+                        <label for="c-message">Message <span class="req">*</span></label>
+                        <textarea id="c-message" name="message" required></textarea>
+                        <span class="error-msg"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+
+                <div class="form-success" role="status">
+                    <div class="icon">✉</div>
+                    <h2>Thanks, <span data-name>friend</span>!</h2>
+                    <p>Your message has been received. Our team will get back to you soon.</p>
+                </div>
+            </div>
+
+            <aside>
+                <div class="info-card">
+                    <h3>Contact details</h3>
+                    <ul class="info-list">
+                        <li><span class="ico">✉️</span><div><small>Email</small><a href="mailto:info@neonnexus.com">info@neonnexus.com</a></div></li>
+                        <li><span class="ico">📷</span><div><small>Instagram</small>@neonnexusfest</div></li>
+                        <li><span class="ico">📍</span><div><small>Venue</small>Main Campus, Open Air Theatre &amp; Labs</div></li>
+                        <li><span class="ico">🕘</span><div><small>Help desk hours</small>Mon – Fri, 9:00 AM – 5:00 PM</div></li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <section class="section section-alt" id="faq">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">FAQs</span>
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="faq">
+                <details>
+                    <summary>How do I register?</summary>
+                    <p>Fill in the form on the <a href="register.html">registration page</a>. You'll receive a confirmation email with your event details.</p>
+                </details>
+                <details>
+                    <summary>Who can participate?</summary>
+                    <p>Neon Nexus is open to all college and university students. Bring your student ID on the day.</p>
+                </details>
+                <details>
+                    <summary>Is there any fee?</summary>
+                    <p>Talks, workshops and night shows are free. Some competitions have a small registration fee, listed on the event page.</p>
+                </details>
+                <details>
+                    <summary>Can I take part in more than one event?</summary>
+                    <p>Yes. Register separately for each event and check the schedule to avoid time clashes.</p>
+                </details>
+                <details>
+                    <summary>Will I get a certificate?</summary>
+                    <p>Every registered participant receives a digital participation certificate. Winners receive merit certificates and prizes.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <a href="index.html" class="brand"><img src="assets/robot.svg" alt=""> Neon Nexus</a>
+                <p>The annual tech &amp; innovation fest for college students. 12 – 14 March 2027.</p>
+            </div>
+            <div>
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="events.html">Events</a></li>
+                    <li><a href="schedule.html">Schedule</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Get Involved</h4>
+                <ul>
+                    <li><a href="register.html">Register</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="contact.html#faq">FAQs</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">© <span id="year">2027</span> Neon Nexus. All rights reserved.</div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
